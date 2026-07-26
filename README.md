@@ -1,1 +1,1 @@
-# Demo
+# Rock Paper Scissors
